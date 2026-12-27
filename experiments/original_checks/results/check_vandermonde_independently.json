@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "scope": "Direct Pascal-Vandermonde algebra, independent of power-basis implementation",
+  "python": "3.9.6",
+  "script_sha256": "10a0163e718b4f1cea33f1c4157be1b37fa31e582d474a2eeaa0e215355e5656",
+  "rows": [
+    {
+      "r": 3,
+      "vandermonde_coefficients": [
+        36,
+        42,
+        15,
+        2
+      ],
+      "delta": "9/176",
+      "raw_cross_product": 22
+    },
+    {
+      "r": 4,
+      "vandermonde_coefficients": [
+        156,
+        209,
+        93,
+        21,
+        2
+      ],
+      "delta": "67/1093",
+      "raw_cross_product": 381
+    },
+    {
+      "r": 5,
+      "vandermonde_coefficients": [
+        696,
+        1083,
+        553,
+        162,
+        27,
+        2
+      ],
+      "delta": "94/1377",
+      "raw_cross_product": 3455
+    },
+    {
+      "r": 6,
+      "vandermonde_coefficients": [
+        3099,
+        5766,
+        3255,
+        1122,
+        249,
+        33,
+        2
+      ],
+      "delta": "1607/21898",
+      "raw_cross_product": 26912
+    },
+    {
+      "r": 7,
+      "vandermonde_coefficients": [
+        13332,
+        31284,
+        19146,
+        7401,
+        1970,
+        354,
+        39,
+        2
+      ],
+      "delta": "217/2806",
+      "raw_cross_product": 196800
+    }
+  ],
+  "budget_search_performed": false,
+  "customer_data": false
+}

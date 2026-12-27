@@ -1,0 +1,5 @@
+# Preserve the bytes covered by experiment, figure, and checker digests on all platforms.
+code/** -text
+experiments/** -text
+figure_sources/** -text
+figures/** -text

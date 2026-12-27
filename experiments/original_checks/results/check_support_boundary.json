@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "scope": "One exact equal-budget example for all r>=2; no graph enumeration",
+  "python": "3.9.6",
+  "script_sha256": "8ee778d2616a9e3c812c3bda8445832029bdf8b20f14c50dad56cc313ebff48d",
+  "constant": 2,
+  "singleton_weights": [
+    1,
+    1,
+    2
+  ],
+  "budget": 4,
+  "pair_support": [
+    [
+      "x",
+      "y"
+    ],
+    [
+      "x",
+      "z"
+    ],
+    [
+      "y",
+      "z"
+    ]
+  ],
+  "coefficients": [
+    {
+      "term": "1",
+      "F_A": 2,
+      "F_B": 2
+    },
+    {
+      "term": "x",
+      "F_A": 1,
+      "F_B": 1
+    },
+    {
+      "term": "y",
+      "F_A": 1,
+      "F_B": 1
+    },
+    {
+      "term": "z",
+      "F_A": 2,
+      "F_B": 2
+    },
+    {
+      "term": "xy",
+      "F_A": 1,
+      "F_B": 1
+    },
+    {
+      "term": "xz",
+      "F_A": 2,
+      "F_B": 1
+    },
+    {
+      "term": "yz",
+      "F_A": 2,
+      "F_B": 1
+    },
+    {
+      "term": "xyz",
+      "F_A": 2,
+      "F_B": 1
+    }
+  ],
+  "query": "z",
+  "response_F_A": 8,
+  "response_F_B": 5,
+  "customer_data": false
+}

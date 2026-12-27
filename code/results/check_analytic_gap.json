@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "scope": "Full rational coefficient identities, not sample evaluation or budget enumeration",
+  "python": "3.9.6",
+  "script_sha256": "16c596b37849b2d4e5d0cb4fc4e5a666dd01380134060218d2126f1c2a6a019e",
+  "small_radius_rows": [
+    {
+      "r": 3,
+      "binomial_coefficients": [
+        36,
+        42,
+        15,
+        2
+      ],
+      "rational_identity_pass": true,
+      "delta_endpoint": "9/176",
+      "ratio_upper_bound": "167/176",
+      "strict_cross_product": 22
+    },
+    {
+      "r": 4,
+      "binomial_coefficients": [
+        156,
+        209,
+        93,
+        21,
+        2
+      ],
+      "rational_identity_pass": true,
+      "delta_endpoint": "67/1093",
+      "ratio_upper_bound": "1026/1093",
+      "strict_cross_product": 381
+    },
+    {
+      "r": 5,
+      "binomial_coefficients": [
+        696,
+        1083,
+        553,
+        162,
+        27,
+        2
+      ],
+      "rational_identity_pass": true,
+      "delta_endpoint": "94/1377",
+      "ratio_upper_bound": "1283/1377",
+      "strict_cross_product": 691
+    },
+    {
+      "r": 6,
+      "binomial_coefficients": [
+        3099,
+        5766,
+        3255,
+        1122,
+        249,
+        33,
+        2
+      ],
+      "rational_identity_pass": true,
+      "delta_endpoint": "1607/21898",
+      "ratio_upper_bound": "20291/21898",
+      "strict_cross_product": 13456
+    },
+    {
+      "r": 7,
+      "binomial_coefficients": [
+        13332,
+        31284,
+        19146,
+        7401,
+        1970,
+        354,
+        39,
+        2
+      ],
+      "rational_identity_pass": true,
+      "delta_endpoint": "217/2806",
+      "ratio_upper_bound": "2589/2806",
+      "strict_cross_product": 1968
+    }
+  ],
+  "large_radius_positive_coefficients_ascending": [
+    77112,
+    1322718,
+    602757,
+    104292,
+    8055,
+    234
+  ],
+  "customer_data": false
+}

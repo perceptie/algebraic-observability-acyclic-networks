@@ -1,0 +1,253 @@
+{
+  "status": "PASS",
+  "scope": "finite full-coefficient falsification screen; not a proof",
+  "bounded_grammar": "read-once integer expressions with positive singleton coefficients; every coefficient at most the stated cap",
+  "bounded_scopes": [
+    {
+      "maximum_variables": 3,
+      "coefficient_cap": 8
+    },
+    {
+      "maximum_variables": 4,
+      "coefficient_cap": 3
+    },
+    {
+      "maximum_variables": 5,
+      "coefficient_cap": 2
+    }
+  ],
+  "random_seed": 20261011,
+  "random_attempts": 5000,
+  "random_variables": [
+    4,
+    7
+  ],
+  "random_budget_limit": 80,
+  "radius_range": "2 through number_of_variables+1",
+  "reference_distance": "all restriction sets, all surviving nonempty coefficients",
+  "classification_test": "reconstruct entire candidate polynomial and compare every coefficient",
+  "counts": {
+    "bounded_n3_cap8": {
+      "formulas": 44548,
+      "queries": 295576,
+      "distance_ge_two_queries": 266016,
+      "radius_comparisons": 794751,
+      "local_equalities": 144,
+      "global_equalities": 72,
+      "candidate_form_queries": 48,
+      "infinite_distance_queries": 153903,
+      "general_budget_distance_ge_two_queries": 260743,
+      "general_budget_radius_comparisons": 779454,
+      "local_radius_comparisons": 501327,
+      "local_equality_queries": 48,
+      "global_equality_queries": 24,
+      "local_bound_violations": 0,
+      "global_bound_violations": 0,
+      "local_classification_mismatches": 0,
+      "global_classification_mismatches": 0
+    },
+    "bounded_n4_cap3": {
+      "formulas": 13153,
+      "queries": 171855,
+      "distance_ge_two_queries": 160518,
+      "radius_comparisons": 627204,
+      "local_equalities": 144,
+      "global_equalities": 0,
+      "candidate_form_queries": 36,
+      "infinite_distance_queries": 106958,
+      "general_budget_distance_ge_two_queries": 143510,
+      "general_budget_radius_comparisons": 565052,
+      "local_radius_comparisons": 304732,
+      "local_equality_queries": 36,
+      "global_equality_queries": 0,
+      "local_bound_violations": 0,
+      "global_bound_violations": 0,
+      "local_classification_mismatches": 0,
+      "global_classification_mismatches": 0
+    },
+    "bounded_n5_cap2": {
+      "formulas": 30977,
+      "queries": 799647,
+      "distance_ge_two_queries": 774300,
+      "radius_comparisons": 3752925,
+      "local_equalities": 1680,
+      "global_equalities": 630,
+      "candidate_form_queries": 360,
+      "infinite_distance_queries": 560520,
+      "general_budget_distance_ge_two_queries": 708548,
+      "general_budget_radius_comparisons": 3471640,
+      "local_radius_comparisons": 1811770,
+      "local_equality_queries": 360,
+      "global_equality_queries": 150,
+      "local_bound_violations": 0,
+      "global_bound_violations": 0,
+      "local_classification_mismatches": 0,
+      "global_classification_mismatches": 0
+    },
+    "sample": {
+      "formulas": 1549,
+      "queries": 70307,
+      "distance_ge_two_queries": 70294,
+      "radius_comparisons": 418985,
+      "local_equalities": 0,
+      "global_equalities": 0,
+      "candidate_form_queries": 0,
+      "infinite_distance_queries": 62146,
+      "general_budget_distance_ge_two_queries": 68411,
+      "general_budget_radius_comparisons": 410988,
+      "local_radius_comparisons": 348677,
+      "local_equality_queries": 0,
+      "global_equality_queries": 0,
+      "local_bound_violations": 0,
+      "global_bound_violations": 0,
+      "local_classification_mismatches": 0,
+      "global_classification_mismatches": 0
+    },
+    "targeted": {
+      "formulas": 1710,
+      "queries": 1710,
+      "distance_ge_two_queries": 1710,
+      "radius_comparisons": 9702,
+      "local_equalities": 2016,
+      "global_equalities": 309,
+      "candidate_form_queries": 360,
+      "infinite_distance_queries": 432,
+      "general_budget_distance_ge_two_queries": 1701,
+      "general_budget_radius_comparisons": 9666,
+      "local_radius_comparisons": 9702,
+      "local_equality_queries": 360,
+      "global_equality_queries": 123,
+      "local_bound_violations": 0,
+      "global_bound_violations": 0,
+      "local_classification_mismatches": 0,
+      "global_classification_mismatches": 0
+    }
+  },
+  "global_equality_counts_by_missing_pair_blocks": {
+    "0": 157,
+    "1": 583,
+    "2": 271
+  },
+  "local_equality_counts_by_missing_pair_blocks": {
+    "0": 696,
+    "1": 2196,
+    "2": 1092
+  },
+  "global_equality_examples": {
+    "0": {
+      "a": 1,
+      "b": 6,
+      "r": 2,
+      "t": 4,
+      "S_mask": 4,
+      "distance": 2,
+      "response": 18,
+      "coefficients": {
+        "0": 1,
+        "1": 2,
+        "2": 2,
+        "3": 4,
+        "4": 2,
+        "5": 4,
+        "6": 4,
+        "7": 8
+      }
+    },
+    "2": {
+      "a": 1,
+      "b": 6,
+      "r": 2,
+      "t": 4,
+      "S_mask": 16,
+      "distance": 2,
+      "response": 18,
+      "coefficients": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "20": 2,
+        "21": 2,
+        "22": 2,
+        "24": 2,
+        "25": 2,
+        "26": 2
+      }
+    },
+    "1": {
+      "a": 1,
+      "b": 6,
+      "r": 3,
+      "t": 5,
+      "S_mask": 8,
+      "distance": 2,
+      "response": 18,
+      "coefficients": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "20": 2,
+        "21": 2,
+        "22": 2,
+        "24": 2,
+        "25": 2,
+        "26": 2,
+        "28": 2,
+        "29": 2,
+        "30": 2
+      }
+    }
+  },
+  "outcome_totals": {
+    "formulas": 91937,
+    "queries": 1339095,
+    "distance_ge_two_queries": 1272838,
+    "radius_comparisons": 5603567,
+    "local_equalities": 3984,
+    "global_equalities": 1011,
+    "candidate_form_queries": 804,
+    "infinite_distance_queries": 883959,
+    "general_budget_distance_ge_two_queries": 1182913,
+    "general_budget_radius_comparisons": 5236800,
+    "local_radius_comparisons": 2976208,
+    "local_equality_queries": 804,
+    "global_equality_queries": 297,
+    "local_bound_violations": 0,
+    "global_bound_violations": 0,
+    "local_classification_mismatches": 0,
+    "global_classification_mismatches": 0
+  },
+  "global_equality_query_counts_by_missing_pair_blocks": {
+    "0": 65,
+    "1": 161,
+    "2": 71
+  },
+  "local_equality_query_counts_by_missing_pair_blocks": {
+    "0": 168,
+    "1": 456,
+    "2": 180
+  },
+  "outcome_counting": "query means one formula-record/retained-set pair; equality_queries counts each such pair once if any tested radius is equal; equalities counts query/radius pairs; counts are not globally deduplicated across records or families",
+  "python": "3.9.6",
+  "script_sha256": "9dc87b227db4aaade3263fb4b4a71a75b1662eb29b7443280707000cf9250d78"
+}

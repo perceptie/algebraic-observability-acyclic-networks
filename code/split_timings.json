@@ -1,0 +1,1163 @@
+{
+  "date_utc": "2026-12-13T11:40:07.287744+00:00",
+  "system": "Darwin",
+  "release": "27.2.1",
+  "machine": "arm64",
+  "cpu": "Apple M2 Pro",
+  "runtime": "CPython 3.9.6",
+  "clock": "process_time_ns",
+  "unit": "ns per block",
+  "order": "all six permutations twice",
+  "orders": [
+    [
+      "maximum",
+      "short_interval",
+      "progression_scan"
+    ],
+    [
+      "maximum",
+      "progression_scan",
+      "short_interval"
+    ],
+    [
+      "short_interval",
+      "maximum",
+      "progression_scan"
+    ],
+    [
+      "short_interval",
+      "progression_scan",
+      "maximum"
+    ],
+    [
+      "progression_scan",
+      "maximum",
+      "short_interval"
+    ],
+    [
+      "progression_scan",
+      "short_interval",
+      "maximum"
+    ],
+    [
+      "maximum",
+      "short_interval",
+      "progression_scan"
+    ],
+    [
+      "maximum",
+      "progression_scan",
+      "short_interval"
+    ],
+    [
+      "short_interval",
+      "maximum",
+      "progression_scan"
+    ],
+    [
+      "short_interval",
+      "progression_scan",
+      "maximum"
+    ],
+    [
+      "progression_scan",
+      "maximum",
+      "short_interval"
+    ],
+    [
+      "progression_scan",
+      "short_interval",
+      "maximum"
+    ]
+  ],
+  "load": "shared workstation, unpinned process",
+  "warmup": "one call per method and case via signature, after small exhaustive check",
+  "sources": {
+    "benchmark_split.py": "28e6d7c173372aa66bec6c8e164aa2c767ea4f7937a8a55b60a7d490aa21be16",
+    "exact_split.py": "323253b510564016da69f5e0d7c775342683b2c67d19530fa3f133bc409bd621"
+  },
+  "preflight": 2310,
+  "blocks": 12,
+  "data": [
+    {
+      "r": 32,
+      "b": 66,
+      "calls_per_block": 1024,
+      "maximizing_t": [
+        64
+      ],
+      "M_bits": 65,
+      "M_unsigned_big_endian_sha256": "5bf0b9b9046059b60fa8d4468a4a408b77be5f552aebac15de79b62f4ad006df",
+      "times": [
+        {
+          "maximum": 5644000,
+          "short_interval": 9057000,
+          "progression_scan": 15636000
+        },
+        {
+          "maximum": 5665000,
+          "progression_scan": 25948000,
+          "short_interval": 8853000
+        },
+        {
+          "short_interval": 13589000,
+          "maximum": 7281000,
+          "progression_scan": 19519000
+        },
+        {
+          "short_interval": 8841000,
+          "progression_scan": 16281000,
+          "maximum": 10288000
+        },
+        {
+          "progression_scan": 14491000,
+          "maximum": 6426000,
+          "short_interval": 13301000
+        },
+        {
+          "progression_scan": 15852000,
+          "short_interval": 8909000,
+          "maximum": 5641000
+        },
+        {
+          "maximum": 9502000,
+          "short_interval": 9541000,
+          "progression_scan": 16668000
+        },
+        {
+          "maximum": 10401000,
+          "progression_scan": 19803000,
+          "short_interval": 8913000
+        },
+        {
+          "short_interval": 17881000,
+          "maximum": 5665000,
+          "progression_scan": 20761000
+        },
+        {
+          "short_interval": 14657000,
+          "progression_scan": 14605000,
+          "maximum": 7386000
+        },
+        {
+          "progression_scan": 16775000,
+          "maximum": 5654000,
+          "short_interval": 14550000
+        },
+        {
+          "progression_scan": 18931000,
+          "short_interval": 14573000,
+          "maximum": 5662000
+        }
+      ]
+    },
+    {
+      "r": 32,
+      "b": 98,
+      "calls_per_block": 1024,
+      "maximizing_t": [
+        95
+      ],
+      "M_bits": 87,
+      "M_unsigned_big_endian_sha256": "7afe9f81324ffc2a7a8e6ea6c220b3690633936516491f02e0d1b96ac551ca54",
+      "times": [
+        {
+          "maximum": 8589000,
+          "short_interval": 15351000,
+          "progression_scan": 26661000
+        },
+        {
+          "maximum": 10159000,
+          "progression_scan": 31480000,
+          "short_interval": 9089000
+        },
+        {
+          "short_interval": 9085000,
+          "maximum": 8597000,
+          "progression_scan": 28600000
+        },
+        {
+          "short_interval": 9960000,
+          "progression_scan": 44252000,
+          "maximum": 10121000
+        },
+        {
+          "progression_scan": 53731000,
+          "maximum": 8595000,
+          "short_interval": 16051000
+        },
+        {
+          "progression_scan": 37968000,
+          "short_interval": 11583000,
+          "maximum": 17595000
+        },
+        {
+          "maximum": 8590000,
+          "short_interval": 14830000,
+          "progression_scan": 36942000
+        },
+        {
+          "maximum": 8626000,
+          "progression_scan": 33570000,
+          "short_interval": 14808000
+        },
+        {
+          "short_interval": 9061000,
+          "maximum": 14233000,
+          "progression_scan": 44877000
+        },
+        {
+          "short_interval": 13588000,
+          "progression_scan": 29669000,
+          "maximum": 10991000
+        },
+        {
+          "progression_scan": 48124000,
+          "maximum": 8608000,
+          "short_interval": 11782000
+        },
+        {
+          "progression_scan": 38699000,
+          "short_interval": 9173000,
+          "maximum": 8606000
+        }
+      ]
+    },
+    {
+      "r": 32,
+      "b": 132,
+      "calls_per_block": 1024,
+      "maximizing_t": [
+        102
+      ],
+      "M_bits": 105,
+      "M_unsigned_big_endian_sha256": "6c5f6afe8b13693c773684a2796b21e50e9dfdd0711e873b49686458c20f53c1",
+      "times": [
+        {
+          "maximum": 8653000,
+          "short_interval": 19504000,
+          "progression_scan": 29117000
+        },
+        {
+          "maximum": 11017000,
+          "progression_scan": 43047000,
+          "short_interval": 18721000
+        },
+        {
+          "short_interval": 20970000,
+          "maximum": 9243000,
+          "progression_scan": 29069000
+        },
+        {
+          "short_interval": 19634000,
+          "progression_scan": 29062000,
+          "maximum": 10189000
+        },
+        {
+          "progression_scan": 35453000,
+          "maximum": 11770000,
+          "short_interval": 22473000
+        },
+        {
+          "progression_scan": 40427000,
+          "short_interval": 19426000,
+          "maximum": 8670000
+        },
+        {
+          "maximum": 8669000,
+          "short_interval": 13820000,
+          "progression_scan": 29436000
+        },
+        {
+          "maximum": 8822000,
+          "progression_scan": 29256000,
+          "short_interval": 13826000
+        },
+        {
+          "short_interval": 15731000,
+          "maximum": 8796000,
+          "progression_scan": 29962000
+        },
+        {
+          "short_interval": 19574000,
+          "progression_scan": 40208000,
+          "maximum": 8765000
+        },
+        {
+          "progression_scan": 29156000,
+          "maximum": 11139000,
+          "short_interval": 17195000
+        },
+        {
+          "progression_scan": 31554000,
+          "short_interval": 19582000,
+          "maximum": 8781000
+        }
+      ]
+    },
+    {
+      "r": 128,
+      "b": 258,
+      "calls_per_block": 256,
+      "maximizing_t": [
+        256
+      ],
+      "M_bits": 257,
+      "M_unsigned_big_endian_sha256": "6badb478e6ddb0a5a701e1e356dcfa97f11646fe364f793a7653c84d071d8bad",
+      "times": [
+        {
+          "maximum": 4413000,
+          "short_interval": 5479000,
+          "progression_scan": 15312000
+        },
+        {
+          "maximum": 8300000,
+          "progression_scan": 12762000,
+          "short_interval": 12818000
+        },
+        {
+          "short_interval": 10832000,
+          "maximum": 4425000,
+          "progression_scan": 12848000
+        },
+        {
+          "short_interval": 5525000,
+          "progression_scan": 20087000,
+          "maximum": 4416000
+        },
+        {
+          "progression_scan": 20687000,
+          "maximum": 4585000,
+          "short_interval": 5457000
+        },
+        {
+          "progression_scan": 12617000,
+          "short_interval": 9846000,
+          "maximum": 5894000
+        },
+        {
+          "maximum": 4412000,
+          "short_interval": 5479000,
+          "progression_scan": 12648000
+        },
+        {
+          "maximum": 4413000,
+          "progression_scan": 14578000,
+          "short_interval": 9485000
+        },
+        {
+          "short_interval": 5471000,
+          "maximum": 6464000,
+          "progression_scan": 15003000
+        },
+        {
+          "short_interval": 5473000,
+          "progression_scan": 12745000,
+          "maximum": 4428000
+        },
+        {
+          "progression_scan": 18274000,
+          "maximum": 4412000,
+          "short_interval": 5467000
+        },
+        {
+          "progression_scan": 13398000,
+          "short_interval": 11365000,
+          "maximum": 4435000
+        }
+      ]
+    },
+    {
+      "r": 128,
+      "b": 386,
+      "calls_per_block": 256,
+      "maximizing_t": [
+        383
+      ],
+      "M_bits": 351,
+      "M_unsigned_big_endian_sha256": "ba473ab3e66baca9578bdefe900fd6960924bd98d7502100447f70200b3c1d20",
+      "times": [
+        {
+          "maximum": 7934000,
+          "short_interval": 10289000,
+          "progression_scan": 32197000
+        },
+        {
+          "maximum": 6080000,
+          "progression_scan": 34330000,
+          "short_interval": 6810000
+        },
+        {
+          "short_interval": 11520000,
+          "maximum": 6069000,
+          "progression_scan": 43883000
+        },
+        {
+          "short_interval": 6309000,
+          "progression_scan": 37810000,
+          "maximum": 6102000
+        },
+        {
+          "progression_scan": 26343000,
+          "maximum": 6085000,
+          "short_interval": 6322000
+        },
+        {
+          "progression_scan": 28849000,
+          "short_interval": 6307000,
+          "maximum": 6060000
+        },
+        {
+          "maximum": 6049000,
+          "short_interval": 6288000,
+          "progression_scan": 26474000
+        },
+        {
+          "maximum": 6067000,
+          "progression_scan": 27222000,
+          "short_interval": 6310000
+        },
+        {
+          "short_interval": 6291000,
+          "maximum": 6104000,
+          "progression_scan": 32135000
+        },
+        {
+          "short_interval": 6321000,
+          "progression_scan": 26172000,
+          "maximum": 6104000
+        },
+        {
+          "progression_scan": 26155000,
+          "maximum": 6101000,
+          "short_interval": 7551000
+        },
+        {
+          "progression_scan": 48501000,
+          "short_interval": 6836000,
+          "maximum": 6046000
+        }
+      ]
+    },
+    {
+      "r": 128,
+      "b": 516,
+      "calls_per_block": 256,
+      "maximizing_t": [
+        414
+      ],
+      "M_bits": 420,
+      "M_unsigned_big_endian_sha256": "fca302a8af99ec4124b0df2d79607821f69a0577ac14f194e98d72a1ddb55f46",
+      "times": [
+        {
+          "maximum": 6177000,
+          "short_interval": 10320000,
+          "progression_scan": 33034000
+        },
+        {
+          "maximum": 6212000,
+          "progression_scan": 37122000,
+          "short_interval": 11611000
+        },
+        {
+          "short_interval": 9497000,
+          "maximum": 6198000,
+          "progression_scan": 35857000
+        },
+        {
+          "short_interval": 7720000,
+          "progression_scan": 29946000,
+          "maximum": 6185000
+        },
+        {
+          "progression_scan": 38242000,
+          "maximum": 6182000,
+          "short_interval": 7705000
+        },
+        {
+          "progression_scan": 29901000,
+          "short_interval": 7869000,
+          "maximum": 6356000
+        },
+        {
+          "maximum": 6885000,
+          "short_interval": 11009000,
+          "progression_scan": 35849000
+        },
+        {
+          "maximum": 6194000,
+          "progression_scan": 35804000,
+          "short_interval": 7736000
+        },
+        {
+          "short_interval": 7696000,
+          "maximum": 8138000,
+          "progression_scan": 30360000
+        },
+        {
+          "short_interval": 8775000,
+          "progression_scan": 41464000,
+          "maximum": 6239000
+        },
+        {
+          "progression_scan": 30563000,
+          "maximum": 9955000,
+          "short_interval": 9347000
+        },
+        {
+          "progression_scan": 35729000,
+          "short_interval": 7741000,
+          "maximum": 7434000
+        }
+      ]
+    },
+    {
+      "r": 512,
+      "b": 1026,
+      "calls_per_block": 48,
+      "maximizing_t": [
+        1024
+      ],
+      "M_bits": 1025,
+      "M_unsigned_big_endian_sha256": "f6b1443b13dedce4c128a9126081810d8103c1d06e9afc256d5ba8b641902a14",
+      "times": [
+        {
+          "maximum": 7788000,
+          "short_interval": 11826000,
+          "progression_scan": 16670000
+        },
+        {
+          "maximum": 13566000,
+          "progression_scan": 17132000,
+          "short_interval": 11670000
+        },
+        {
+          "short_interval": 6600000,
+          "maximum": 6357000,
+          "progression_scan": 13207000
+        },
+        {
+          "short_interval": 6583000,
+          "progression_scan": 20725000,
+          "maximum": 6339000
+        },
+        {
+          "progression_scan": 13241000,
+          "maximum": 11425000,
+          "short_interval": 6605000
+        },
+        {
+          "progression_scan": 19130000,
+          "short_interval": 8260000,
+          "maximum": 7903000
+        },
+        {
+          "maximum": 13184000,
+          "short_interval": 8611000,
+          "progression_scan": 13216000
+        },
+        {
+          "maximum": 6353000,
+          "progression_scan": 14241000,
+          "short_interval": 13803000
+        },
+        {
+          "short_interval": 8873000,
+          "maximum": 6337000,
+          "progression_scan": 13199000
+        },
+        {
+          "short_interval": 6639000,
+          "progression_scan": 18912000,
+          "maximum": 6365000
+        },
+        {
+          "progression_scan": 13337000,
+          "maximum": 7237000,
+          "short_interval": 6655000
+        },
+        {
+          "progression_scan": 16117000,
+          "short_interval": 6622000,
+          "maximum": 6351000
+        }
+      ]
+    },
+    {
+      "r": 512,
+      "b": 1538,
+      "calls_per_block": 48,
+      "maximizing_t": [
+        1535
+      ],
+      "M_bits": 1407,
+      "M_unsigned_big_endian_sha256": "0752a6305334bb41cb6229360e7279fd52b41107c307d2bb83946f2bceaf339c",
+      "times": [
+        {
+          "maximum": 7595000,
+          "short_interval": 7701000,
+          "progression_scan": 38166000
+        },
+        {
+          "maximum": 8050000,
+          "progression_scan": 35065000,
+          "short_interval": 13434000
+        },
+        {
+          "short_interval": 7668000,
+          "maximum": 7586000,
+          "progression_scan": 30468000
+        },
+        {
+          "short_interval": 13006000,
+          "progression_scan": 30498000,
+          "maximum": 7600000
+        },
+        {
+          "progression_scan": 33712000,
+          "maximum": 7580000,
+          "short_interval": 7636000
+        },
+        {
+          "progression_scan": 36002000,
+          "short_interval": 7677000,
+          "maximum": 7570000
+        },
+        {
+          "maximum": 7558000,
+          "short_interval": 7633000,
+          "progression_scan": 40039000
+        },
+        {
+          "maximum": 7566000,
+          "progression_scan": 35862000,
+          "short_interval": 7647000
+        },
+        {
+          "short_interval": 7629000,
+          "maximum": 9213000,
+          "progression_scan": 43054000
+        },
+        {
+          "short_interval": 9536000,
+          "progression_scan": 30347000,
+          "maximum": 11343000
+        },
+        {
+          "progression_scan": 39040000,
+          "maximum": 7547000,
+          "short_interval": 8517000
+        },
+        {
+          "progression_scan": 30326000,
+          "short_interval": 11946000,
+          "maximum": 8184000
+        }
+      ]
+    },
+    {
+      "r": 512,
+      "b": 2052,
+      "calls_per_block": 48,
+      "maximizing_t": [
+        1668
+      ],
+      "M_bits": 1683,
+      "M_unsigned_big_endian_sha256": "e5f3c168f01b88f41805f1af1a8a3e363334a9cc8049afa37a24c03226d7f494",
+      "times": [
+        {
+          "maximum": 12899000,
+          "short_interval": 8217000,
+          "progression_scan": 46271000
+        },
+        {
+          "maximum": 10420000,
+          "progression_scan": 40309000,
+          "short_interval": 8928000
+        },
+        {
+          "short_interval": 8226000,
+          "maximum": 7838000,
+          "progression_scan": 46268000
+        },
+        {
+          "short_interval": 11480000,
+          "progression_scan": 46785000,
+          "maximum": 8435000
+        },
+        {
+          "progression_scan": 56644000,
+          "maximum": 9838000,
+          "short_interval": 8774000
+        },
+        {
+          "progression_scan": 53774000,
+          "short_interval": 8215000,
+          "maximum": 9543000
+        },
+        {
+          "maximum": 8854000,
+          "short_interval": 11103000,
+          "progression_scan": 43516000
+        },
+        {
+          "maximum": 7841000,
+          "progression_scan": 57121000,
+          "short_interval": 8222000
+        },
+        {
+          "short_interval": 8802000,
+          "maximum": 7837000,
+          "progression_scan": 46286000
+        },
+        {
+          "short_interval": 8218000,
+          "progression_scan": 46360000,
+          "maximum": 12925000
+        },
+        {
+          "progression_scan": 40882000,
+          "maximum": 8688000,
+          "short_interval": 8215000
+        },
+        {
+          "progression_scan": 41110000,
+          "short_interval": 12491000,
+          "maximum": 8650000
+        }
+      ]
+    },
+    {
+      "r": 2048,
+      "b": 4098,
+      "calls_per_block": 4,
+      "maximizing_t": [
+        4096
+      ],
+      "M_bits": 4097,
+      "M_unsigned_big_endian_sha256": "de560b48d5a8667b4cd7f598dd84e6cd268fb5f65768c851e731a01bbddb679b",
+      "times": [
+        {
+          "maximum": 6646000,
+          "short_interval": 6659000,
+          "progression_scan": 10503000
+        },
+        {
+          "maximum": 6578000,
+          "progression_scan": 10476000,
+          "short_interval": 6690000
+        },
+        {
+          "short_interval": 7584000,
+          "maximum": 6603000,
+          "progression_scan": 10506000
+        },
+        {
+          "short_interval": 10325000,
+          "progression_scan": 13245000,
+          "maximum": 10628000
+        },
+        {
+          "progression_scan": 11689000,
+          "maximum": 6622000,
+          "short_interval": 7480000
+        },
+        {
+          "progression_scan": 13599000,
+          "short_interval": 6675000,
+          "maximum": 9465000
+        },
+        {
+          "maximum": 11405000,
+          "short_interval": 7260000,
+          "progression_scan": 10492000
+        },
+        {
+          "maximum": 6586000,
+          "progression_scan": 14371000,
+          "short_interval": 12139000
+        },
+        {
+          "short_interval": 8723000,
+          "maximum": 6673000,
+          "progression_scan": 17261000
+        },
+        {
+          "short_interval": 8842000,
+          "progression_scan": 13490000,
+          "maximum": 6593000
+        },
+        {
+          "progression_scan": 16146000,
+          "maximum": 7187000,
+          "short_interval": 7848000
+        },
+        {
+          "progression_scan": 11881000,
+          "short_interval": 10727000,
+          "maximum": 6583000
+        }
+      ]
+    },
+    {
+      "r": 2048,
+      "b": 6146,
+      "calls_per_block": 4,
+      "maximizing_t": [
+        6143
+      ],
+      "M_bits": 5638,
+      "M_unsigned_big_endian_sha256": "8a26d48153f2569b261999016190e30d62f1c182d89d5824983c81098650c2ad",
+      "times": [
+        {
+          "maximum": 8164000,
+          "short_interval": 8173000,
+          "progression_scan": 35651000
+        },
+        {
+          "maximum": 8158000,
+          "progression_scan": 33562000,
+          "short_interval": 8176000
+        },
+        {
+          "short_interval": 8420000,
+          "maximum": 9015000,
+          "progression_scan": 30730000
+        },
+        {
+          "short_interval": 10371000,
+          "progression_scan": 31104000,
+          "maximum": 9451000
+        },
+        {
+          "progression_scan": 34109000,
+          "maximum": 10819000,
+          "short_interval": 8262000
+        },
+        {
+          "progression_scan": 36014000,
+          "short_interval": 10753000,
+          "maximum": 8386000
+        },
+        {
+          "maximum": 11923000,
+          "short_interval": 12253000,
+          "progression_scan": 39926000
+        },
+        {
+          "maximum": 9466000,
+          "progression_scan": 36664000,
+          "short_interval": 8483000
+        },
+        {
+          "short_interval": 8167000,
+          "maximum": 12393000,
+          "progression_scan": 34608000
+        },
+        {
+          "short_interval": 8377000,
+          "progression_scan": 30273000,
+          "maximum": 11345000
+        },
+        {
+          "progression_scan": 35053000,
+          "maximum": 12166000,
+          "short_interval": 13658000
+        },
+        {
+          "progression_scan": 33977000,
+          "short_interval": 8587000,
+          "maximum": 8779000
+        }
+      ]
+    },
+    {
+      "r": 2048,
+      "b": 8196,
+      "calls_per_block": 4,
+      "maximizing_t": [
+        6675
+      ],
+      "M_bits": 6736,
+      "M_unsigned_big_endian_sha256": "7fc4778790c539728b18c5aa3c7579b306c859e72d821724188041b12c5011e8",
+      "times": [
+        {
+          "maximum": 9941000,
+          "short_interval": 11962000,
+          "progression_scan": 44272000
+        },
+        {
+          "maximum": 11484000,
+          "progression_scan": 35403000,
+          "short_interval": 8563000
+        },
+        {
+          "short_interval": 8556000,
+          "maximum": 8476000,
+          "progression_scan": 37109000
+        },
+        {
+          "short_interval": 13627000,
+          "progression_scan": 40222000,
+          "maximum": 13472000
+        },
+        {
+          "progression_scan": 46271000,
+          "maximum": 9655000,
+          "short_interval": 10054000
+        },
+        {
+          "progression_scan": 45022000,
+          "short_interval": 8608000,
+          "maximum": 11680000
+        },
+        {
+          "maximum": 11540000,
+          "short_interval": 12357000,
+          "progression_scan": 41038000
+        },
+        {
+          "maximum": 9440000,
+          "progression_scan": 36072000,
+          "short_interval": 12458000
+        },
+        {
+          "short_interval": 11819000,
+          "maximum": 11088000,
+          "progression_scan": 43469000
+        },
+        {
+          "short_interval": 10254000,
+          "progression_scan": 41963000,
+          "maximum": 12676000
+        },
+        {
+          "progression_scan": 40729000,
+          "maximum": 12252000,
+          "short_interval": 10575000
+        },
+        {
+          "progression_scan": 38596000,
+          "short_interval": 11553000,
+          "maximum": 14052000
+        }
+      ]
+    },
+    {
+      "r": 8192,
+      "b": 16386,
+      "calls_per_block": 1,
+      "maximizing_t": [
+        16384
+      ],
+      "M_bits": 16385,
+      "M_unsigned_big_endian_sha256": "686bed8ba652fde6df63dc85f975e5cf29bdd2997e071d394b6211ad8f31c388",
+      "times": [
+        {
+          "maximum": 27149000,
+          "short_interval": 24370000,
+          "progression_scan": 35065000
+        },
+        {
+          "maximum": 29176000,
+          "progression_scan": 41678000,
+          "short_interval": 34522000
+        },
+        {
+          "short_interval": 31611000,
+          "maximum": 35383000,
+          "progression_scan": 46329000
+        },
+        {
+          "short_interval": 34151000,
+          "progression_scan": 46441000,
+          "maximum": 30929000
+        },
+        {
+          "progression_scan": 44657000,
+          "maximum": 26413000,
+          "short_interval": 31262000
+        },
+        {
+          "progression_scan": 42629000,
+          "short_interval": 28926000,
+          "maximum": 31562000
+        },
+        {
+          "maximum": 28341000,
+          "short_interval": 24517000,
+          "progression_scan": 46038000
+        },
+        {
+          "maximum": 27178000,
+          "progression_scan": 38018000,
+          "short_interval": 32116000
+        },
+        {
+          "short_interval": 32819000,
+          "maximum": 27691000,
+          "progression_scan": 41948000
+        },
+        {
+          "short_interval": 24414000,
+          "progression_scan": 43023000,
+          "maximum": 32934000
+        },
+        {
+          "progression_scan": 37665000,
+          "maximum": 28021000,
+          "short_interval": 27352000
+        },
+        {
+          "progression_scan": 43979000,
+          "short_interval": 29023000,
+          "maximum": 28279000
+        }
+      ]
+    },
+    {
+      "r": 8192,
+      "b": 24578,
+      "calls_per_block": 1,
+      "maximizing_t": [
+        24575
+      ],
+      "M_bits": 22563,
+      "M_unsigned_big_endian_sha256": "7f9aef92ecc090558fc8a222f868e78b2fca60393bc5b7675b0dba7d1c5e87f4",
+      "times": [
+        {
+          "maximum": 41256000,
+          "short_interval": 37538000,
+          "progression_scan": 116900000
+        },
+        {
+          "maximum": 35037000,
+          "progression_scan": 120348000,
+          "short_interval": 39220000
+        },
+        {
+          "short_interval": 38894000,
+          "maximum": 39252000,
+          "progression_scan": 116732000
+        },
+        {
+          "short_interval": 36407000,
+          "progression_scan": 110662000,
+          "maximum": 29960000
+        },
+        {
+          "progression_scan": 103603000,
+          "maximum": 35958000,
+          "short_interval": 36594000
+        },
+        {
+          "progression_scan": 120939000,
+          "short_interval": 36333000,
+          "maximum": 36366000
+        },
+        {
+          "maximum": 31244000,
+          "short_interval": 32659000,
+          "progression_scan": 108130000
+        },
+        {
+          "maximum": 35801000,
+          "progression_scan": 122580000,
+          "short_interval": 41311000
+        },
+        {
+          "short_interval": 34406000,
+          "maximum": 36867000,
+          "progression_scan": 115404000
+        },
+        {
+          "short_interval": 34041000,
+          "progression_scan": 123561000,
+          "maximum": 36320000
+        },
+        {
+          "progression_scan": 111465000,
+          "maximum": 37149000,
+          "short_interval": 34424000
+        },
+        {
+          "progression_scan": 114583000,
+          "short_interval": 29972000,
+          "maximum": 34277000
+        }
+      ]
+    },
+    {
+      "r": 8192,
+      "b": 32772,
+      "calls_per_block": 1,
+      "maximizing_t": [
+        26712
+      ],
+      "M_bits": 26950,
+      "M_unsigned_big_endian_sha256": "4a78c77dfdd63fc61fc371853f2df6bb387616527c7082bb2f09481da94b2a90",
+      "times": [
+        {
+          "maximum": 38894000,
+          "short_interval": 40729000,
+          "progression_scan": 150371000
+        },
+        {
+          "maximum": 32134000,
+          "progression_scan": 129449000,
+          "short_interval": 37837000
+        },
+        {
+          "short_interval": 33236000,
+          "maximum": 38962000,
+          "progression_scan": 130223000
+        },
+        {
+          "short_interval": 40496000,
+          "progression_scan": 131610000,
+          "maximum": 38481000
+        },
+        {
+          "progression_scan": 136206000,
+          "maximum": 38053000,
+          "short_interval": 42266000
+        },
+        {
+          "progression_scan": 140015000,
+          "short_interval": 38801000,
+          "maximum": 41910000
+        },
+        {
+          "maximum": 37953000,
+          "short_interval": 37092000,
+          "progression_scan": 128800000
+        },
+        {
+          "maximum": 37362000,
+          "progression_scan": 134942000,
+          "short_interval": 34412000
+        },
+        {
+          "short_interval": 35567000,
+          "maximum": 40930000,
+          "progression_scan": 130158000
+        },
+        {
+          "short_interval": 34253000,
+          "progression_scan": 127390000,
+          "maximum": 36199000
+        },
+        {
+          "progression_scan": 124632000,
+          "maximum": 35244000,
+          "short_interval": 37329000
+        },
+        {
+          "progression_scan": 140680000,
+          "short_interval": 39437000,
+          "maximum": 35622000
+        }
+      ]
+    }
+  ]
+}

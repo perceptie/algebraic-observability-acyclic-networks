@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "scope": "bounded full-coefficient distance and local-kernel check; not a proof",
+  "bounded_variables": 3,
+  "coefficient_cap": 4,
+  "sample_seed": 20261010,
+  "sample_formula_attempts": 600,
+  "sample_variables": [
+    4,
+    6
+  ],
+  "bounded_formulas": 2795,
+  "sampled_witness_formulas": 314,
+  "queries": 28247,
+  "finite_queries": 10784,
+  "infinite_queries": 17463,
+  "new_local_bound_checks": 69271,
+  "small_residual_bound_checks": 29813,
+  "deep_formula_padding_layers": 2000,
+  "family_counts": {
+    "bounded": {
+      "formulas": 2795,
+      "queries": 17537,
+      "finite_queries": 9241,
+      "infinite_queries": 8296,
+      "distance_ge_two_queries": 13996,
+      "general_budget_distance_ge_two_queries": 11637,
+      "algorithm_reference_mismatches": 0,
+      "invalid_returned_restrictions": 0
+    },
+    "sampled": {
+      "formulas": 314,
+      "queries": 10710,
+      "finite_queries": 1543,
+      "infinite_queries": 9167,
+      "distance_ge_two_queries": 10710,
+      "general_budget_distance_ge_two_queries": 10545,
+      "algorithm_reference_mismatches": 0,
+      "invalid_returned_restrictions": 0
+    }
+  },
+  "outcome_totals": {
+    "formulas": 3109,
+    "queries": 28247,
+    "finite_queries": 10784,
+    "infinite_queries": 17463,
+    "distance_ge_two_queries": 24706,
+    "general_budget_distance_ge_two_queries": 22182,
+    "algorithm_reference_mismatches": 0,
+    "invalid_returned_restrictions": 0
+  },
+  "outcome_counting": "query means one formula-record/retained-set pair; infinity is included in distance >= 2; general budget means b >= 6",
+  "distance_counts": {
+    "0": 436,
+    "1": 3105,
+    "infinity": 17463,
+    "2": 5700,
+    "3": 479,
+    "5": 538,
+    "4": 526
+  },
+  "python": "3.9.6",
+  "script_sha256": "dd3319c4ecd9d28fd7903e733a1990301538b535f70abf2a962d9e9f72163640",
+  "algorithm_sha256": "fc628f4c9ac6aa663742b900f830672b240f100dd3e29e6d235889a187991c49"
+}

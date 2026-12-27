@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "scope": "bounded exact identities and attaining constructions; not a proof",
+  "python": "3.9.6",
+  "kernel_t_range": [
+    4,
+    64
+  ],
+  "kernel_r_range": "2 <= r <= t+1",
+  "identity_parameter_pairs": 2074,
+  "extremum_r_range": [
+    2,
+    10
+  ],
+  "extremum_b_range": [
+    6,
+    50
+  ],
+  "extremum_parameter_pairs": 405,
+  "attaining_queries": 3645,
+  "external_constants": [
+    1,
+    2,
+    5
+  ],
+  "block_types": [
+    "two coefficient-two",
+    "mixed",
+    "two missing pairs"
+  ],
+  "strict_improvement_example": {
+    "r": 3,
+    "b": 9,
+    "exact": 104,
+    "old_envelope": 106,
+    "t": 7
+  },
+  "script_sha256": "a71728a522e256a69a8f533aafd82887e371eff633ad7bfa5208adb974c7e17f",
+  "algorithm_sha256": "fc628f4c9ac6aa663742b900f830672b240f100dd3e29e6d235889a187991c49"
+}

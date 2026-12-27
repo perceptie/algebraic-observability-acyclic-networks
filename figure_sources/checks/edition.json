@@ -1,0 +1,200 @@
+{
+  "1": {
+    "mm": 164.4931,
+    "scripts": [
+      "2"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "58dd13e093fceee138188fd831cbfd2263342e8ba378b711d421b24ff8058828",
+    "page": 2,
+    "file": "fig01_paths.pdf"
+  },
+  "2": {
+    "mm": 164.4931,
+    "scripts": [
+      "𝑟"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "5fbf67042c470f0a9dc4f6fdd91b259ac2ff73561f1446e6edccbfd7559828e5",
+    "page": 7,
+    "file": "fig02_split.pdf"
+  },
+  "3": {
+    "mm": 164.4931,
+    "scripts": [
+      "10",
+      "3",
+      "4",
+      "6"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "6cc598ab0875201108852fa8d16ef24dc667884367f77c379055108fc65ac6b2",
+    "page": 9,
+    "file": "fig03_layers.pdf"
+  },
+  "4": {
+    "mm": 164.4931,
+    "scripts": [
+      "/",
+      "0",
+      "1",
+      "2",
+      "3",
+      "−",
+      "∗",
+      "𝑏",
+      "𝑟"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "798d1b94d9dd664b1bb1b9e4994521e5100b92749635ba7b521ae8eb89add9d4",
+    "page": 12,
+    "file": "fig04_limits.pdf"
+  },
+  "5": {
+    "mm": 164.4931,
+    "scripts": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "−",
+      "∗"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "268008a7c467bdb90468a229cd790d3f08216133063a55eb0a78602f5ab3549d",
+    "page": 14,
+    "file": "fig05_lattice.pdf"
+  },
+  "6": {
+    "mm": 164.4931,
+    "scripts": [],
+    "jpegs": [],
+    "rasters": [],
+    "old": "4d2db0ad64ccbb8e3eba735a3108225b4ce8de64f19ff34fc64f70423b1d7f04",
+    "page": 17,
+    "file": "fig06_information.pdf"
+  },
+  "S1": {
+    "mm": 164.4931,
+    "scripts": [
+      "2"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "e4346e0aa93257aff1af669909199f84d2a8c6c91c8a5e7cc0471ab317de4959",
+    "page": 6,
+    "file": "figS1_support.pdf"
+  },
+  "S2": {
+    "mm": 164.4931,
+    "scripts": [
+      "/",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "−",
+      "∗",
+      "𝑟"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "f31441023423b295dbc00e92489a6e95102d7b08896d8ebfc2440dd135c4aca2",
+    "page": 12,
+    "file": "figS2_windows.pdf"
+  },
+  "S3": {
+    "mm": 164.4931,
+    "scripts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "∗",
+      "𝑘",
+      "𝑟"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "533aa7ce6ffe957c4643fabf473256044e0d46f5e9a3d6df4e2d41e362296927",
+    "page": 16,
+    "file": "figS3_layers.pdf"
+  },
+  "S4": {
+    "mm": 164.4931,
+    "scripts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6",
+      "8",
+      "−"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "7813035e32f20cdcdb44fd7e6f050c80fbcb7062dc0eef3f8526e8c07506ea0a",
+    "page": 22,
+    "file": "figS4_states.pdf"
+  },
+  "S5": {
+    "mm": 164.4931,
+    "scripts": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "547c1f5d661a8b4c5a83e74c89dc464978a3d52019e926329a8d3d282865de81",
+    "page": 25,
+    "file": "figS5_trees.pdf"
+  },
+  "S6": {
+    "mm": 164.4931,
+    "scripts": [
+      "1",
+      "2"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "1bb1ac807be7275b759e830a331eb03857054c290d546760918fd88255d1edae",
+    "page": 27,
+    "file": "figS6_chords.pdf"
+  },
+  "S7": {
+    "mm": 164.4931,
+    "scripts": [
+      "1",
+      "2",
+      "3",
+      "′"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "32ce816daa0121cd99511a22d1ddc5b91b4b1928ec002fd7ddaa649e190e3708",
+    "page": 31,
+    "file": "figS7_spine.pdf"
+  },
+  "S8": {
+    "mm": 164.4931,
+    "scripts": [
+      "3"
+    ],
+    "jpegs": [],
+    "rasters": [],
+    "old": "0cb6ab6c313ef1f3c543a63e1043b2e9ecaaa923628007d434f2668a77727444",
+    "page": 36,
+    "file": "figS8_backbone.pdf"
+  }
+}

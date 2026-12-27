@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.DS_Store
+tmp_*/
+*.tmp
